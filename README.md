@@ -1,3 +1,7 @@
+# Update
+
+The Chordonomicon dataset is temporarily not available.
+
 # Chordonomicon
 Chordonomicon: A Dataset of 666,000 Chord Progressions
 
@@ -205,10 +209,7 @@ Using convert_mirex.ipynb you can convert the chord progressions into Harte synt
 
 We  offer three additional Python scripts: one for transposing chords into all tonalities (for data augmentation purposes), another for converting chords into their corresponding notes (e.g., A:7 → ['la','do\#,'mi','sol']), and a third script that generates a binary 12-semitone list representation for each chord, commencing with the note C (e.g., C:maj7 → [1,0,0,0,1,0,0,1,0,0,0,1]) (all scripts are in convert_to_mappings.ipynb).
 
-The full updated dataset (as of 12/3/2024) can be downloaded from here:
-https://huggingface.co/datasets/ailsntua/Chordonomicon
 
-For a detailed description of the Chordonomicon Dataset, please see our paper on arXiv [https://doi.org/10.48550/arXiv.2410.22046]. If you use this dataset, kindly cite the paper to acknowledge the work.
 
 ### Citation
 > @article{kantarelis2024chordonomicon,
